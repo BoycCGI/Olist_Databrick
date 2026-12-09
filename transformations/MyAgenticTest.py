@@ -1,6 +1,8 @@
 import dlt
 from pyspark.sql import functions as F
 
+# Test second commit + push
+
 # 1. Customer Dimension (dim_customers) with median geolocation
 @dlt.table(name="dim_customers")
 def dim_customers():
